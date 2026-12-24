@@ -61,7 +61,7 @@ class SAE(nn.Module):
         
         # Research-based init: Encoder as transpose of decoder to prevent dead latents (from OpenAI SAE scaling paper)
         with torch.no_grad():
-            self.encoder.weight.data = self.decoder.weight.data.t()
+            self.encoder.weight.data = self.decoder.weight.data.t().clone()
             # Normalize decoder columns to unit norm (standard for feature directions in SAEs)
             self.decoder.weight.div_(torch.norm(self.decoder.weight, dim=0, keepdim=True) + 1e-8)
             # Positive bias init for encoder to encourage initial activations >0

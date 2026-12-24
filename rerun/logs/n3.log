@@ -1,0 +1,548 @@
+2026-12-23 14:56:37,707 - INFO - Starting seed 0 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 14:56:47,821 - INFO - Seed 0, Epoch 0: Val MSE 0.1633, Net Dead Frac 0.0000
+2026-12-23 14:56:48,512 - INFO - Seed 0, Epoch 50: Val MSE 0.1242, Net Dead Frac 0.0000
+2026-12-23 14:56:49,287 - INFO - Seed 0, Epoch 100: Val MSE 0.1091, Net Dead Frac 0.0000
+2026-12-23 14:56:50,109 - INFO - Seed 0, Epoch 150: Val MSE 0.0926, Net Dead Frac 0.0000
+2026-12-23 14:56:50,810 - INFO - Seed 0, Epoch 200: Val MSE 0.0651, Net Dead Frac 0.0000
+2026-12-23 14:56:51,582 - INFO - Seed 0, Epoch 250: Val MSE 0.0573, Net Dead Frac 0.0000
+2026-12-23 14:56:52,249 - INFO - Seed 0, Epoch 300: Val MSE 0.0549, Net Dead Frac 0.0000
+2026-12-23 14:56:52,952 - INFO - Seed 0, Epoch 350: Val MSE 0.0543, Net Dead Frac 0.0000
+2026-12-23 14:56:53,722 - INFO - Seed 0, Epoch 400: Val MSE 0.0537, Net Dead Frac 0.0000
+2026-12-23 14:56:54,849 - INFO - Seed 0, Epoch 450: Val MSE 0.0531, Net Dead Frac 0.0000
+2026-12-23 14:56:55,952 - INFO - Seed 0, Epoch 500: Val MSE 0.0524, Net Dead Frac 0.0000
+2026-12-23 14:56:56,811 - INFO - Seed 0, Epoch 550: Val MSE 0.0516, Net Dead Frac 0.0000
+2026-12-23 14:56:57,883 - INFO - Seed 0, Epoch 600: Val MSE 0.0509, Net Dead Frac 0.0000
+2026-12-23 14:56:58,604 - INFO - Seed 0, Epoch 650: Val MSE 0.0500, Net Dead Frac 0.0000
+2026-12-23 14:56:59,301 - INFO - Seed 0, Epoch 700: Val MSE 0.0488, Net Dead Frac 0.0000
+2026-12-23 14:57:00,037 - INFO - Seed 0, Epoch 750: Val MSE 0.0471, Net Dead Frac 0.0000
+2026-12-23 14:57:00,825 - INFO - Seed 0, Epoch 800: Val MSE 0.0456, Net Dead Frac 0.0000
+2026-12-23 14:57:01,651 - INFO - Seed 0, Epoch 850: Val MSE 0.0450, Net Dead Frac 0.0000
+2026-12-23 14:57:02,406 - INFO - Seed 0, Epoch 900: Val MSE 0.0446, Net Dead Frac 0.0000
+2026-12-23 14:57:03,390 - INFO - Seed 0, Epoch 950: Val MSE 0.0444, Net Dead Frac 0.0000
+2026-12-23 14:57:04,451 - INFO - Seed 0, Epoch 1000: Val MSE 0.0441, Net Dead Frac 0.0000
+2026-12-23 14:57:05,476 - INFO - Seed 0, Epoch 1050: Val MSE 0.0438, Net Dead Frac 0.0000
+2026-12-23 14:57:06,370 - INFO - Seed 0, Epoch 1100: Val MSE 0.0423, Net Dead Frac 0.0000
+2026-12-23 14:57:07,307 - INFO - Seed 0, Epoch 1150: Val MSE 0.0354, Net Dead Frac 0.0000
+2026-12-23 14:57:08,234 - INFO - Seed 0, Epoch 1200: Val MSE 0.0320, Net Dead Frac 0.0000
+2026-12-23 14:57:09,105 - INFO - Seed 0, Epoch 1250: Val MSE 0.0311, Net Dead Frac 0.0000
+2026-12-23 14:57:09,945 - INFO - Seed 0, Epoch 1300: Val MSE 0.0301, Net Dead Frac 0.0000
+2026-12-23 14:57:10,923 - INFO - Seed 0, Epoch 1350: Val MSE 0.0293, Net Dead Frac 0.0000
+2026-12-23 14:57:11,892 - INFO - Seed 0, Epoch 1400: Val MSE 0.0284, Net Dead Frac 0.0000
+2026-12-23 14:57:12,712 - INFO - Seed 0, Epoch 1450: Val MSE 0.0275, Net Dead Frac 0.0000
+2026-12-23 14:57:13,508 - INFO - Seed 0, Epoch 1500: Val MSE 0.0267, Net Dead Frac 0.0000
+2026-12-23 14:57:14,362 - INFO - Seed 0, Epoch 1550: Val MSE 0.0259, Net Dead Frac 0.0000
+2026-12-23 14:57:15,366 - INFO - Seed 0, Epoch 1600: Val MSE 0.0255, Net Dead Frac 0.0000
+2026-12-23 14:57:16,623 - INFO - Seed 0, Epoch 1650: Val MSE 0.0253, Net Dead Frac 0.0000
+2026-12-23 14:57:17,446 - INFO - Seed 0, Epoch 1700: Val MSE 0.0251, Net Dead Frac 0.0000
+2026-12-23 14:57:18,210 - INFO - Seed 0, Epoch 1750: Val MSE 0.0248, Net Dead Frac 0.0000
+2026-12-23 14:57:19,003 - INFO - Seed 0, Epoch 1800: Val MSE 0.0245, Net Dead Frac 0.0000
+2026-12-23 14:57:19,799 - INFO - Seed 0, Epoch 1850: Val MSE 0.0242, Net Dead Frac 0.0000
+2026-12-23 14:57:20,544 - INFO - Seed 0, Epoch 1900: Val MSE 0.0240, Net Dead Frac 0.0000
+2026-12-23 14:57:21,267 - INFO - Seed 0, Epoch 1950: Val MSE 0.0235, Net Dead Frac 0.0000
+2026-12-23 14:57:21,970 - INFO - Seed 0, Epoch 1999: Val MSE 0.0229, Net Dead Frac 0.0000
+2026-12-23 14:57:21,982 - INFO - Seed 0, SAE Epoch 0: L0 0.5460
+2026-12-23 14:57:22,305 - INFO - Seed 0, SAE Epoch 100: L0 0.3679
+2026-12-23 14:57:22,790 - INFO - Seed 0, SAE Epoch 200: L0 0.3136
+2026-12-23 14:57:23,172 - INFO - Seed 0, SAE Epoch 300: L0 0.2895
+2026-12-23 14:57:23,498 - INFO - Seed 0, SAE Epoch 400: L0 0.2703
+2026-12-23 14:57:23,875 - INFO - Seed 0, SAE Epoch 500: L0 0.2546
+2026-12-23 14:57:24,275 - INFO - Seed 0, SAE Epoch 600: L0 0.2383
+2026-12-23 14:57:24,641 - INFO - Seed 0, SAE Epoch 700: L0 0.1668
+2026-12-23 14:57:24,968 - INFO - Seed 0, SAE Epoch 800: L0 0.1593
+2026-12-23 14:57:25,310 - INFO - Seed 0, SAE Epoch 900: L0 0.1541
+2026-12-23 14:57:25,673 - INFO - Seed 0, SAE Epoch 999: L0 0.1482
+2026-12-23 14:57:26,586 - INFO - Seed 0 Metrics: MACS 0.2805, Calib MACS 0.4011, Sparsity W4 0.0475, L0 Sparsity 0.4814, SAE MSE 0.9172, Interference 7.4754, Train MSE 0.0165, Val MSE 0.0229
+2026-12-23 14:57:26,592 - INFO - Starting seed 1 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 14:57:27,917 - INFO - Seed 1, Epoch 0: Val MSE 0.1185, Net Dead Frac 0.0000
+2026-12-23 14:57:28,659 - INFO - Seed 1, Epoch 50: Val MSE 0.0899, Net Dead Frac 0.0000
+2026-12-23 14:57:29,470 - INFO - Seed 1, Epoch 100: Val MSE 0.0764, Net Dead Frac 0.0000
+2026-12-23 14:57:30,224 - INFO - Seed 1, Epoch 150: Val MSE 0.0417, Net Dead Frac 0.0000
+2026-12-23 14:57:31,326 - INFO - Seed 1, Epoch 200: Val MSE 0.0293, Net Dead Frac 0.0000
+2026-12-23 14:57:32,057 - INFO - Seed 1, Epoch 250: Val MSE 0.0287, Net Dead Frac 0.0000
+2026-12-23 14:57:32,728 - INFO - Seed 1, Epoch 300: Val MSE 0.0285, Net Dead Frac 0.0000
+2026-12-23 14:57:33,436 - INFO - Seed 1, Epoch 350: Val MSE 0.0285, Net Dead Frac 0.0000
+2026-12-23 14:57:34,134 - INFO - Seed 1, Epoch 400: Val MSE 0.0284, Net Dead Frac 0.0000
+2026-12-23 14:57:34,901 - INFO - Seed 1, Epoch 450: Val MSE 0.0283, Net Dead Frac 0.0000
+2026-12-23 14:57:35,613 - INFO - Seed 1, Epoch 500: Val MSE 0.0282, Net Dead Frac 0.0000
+2026-12-23 14:57:36,276 - INFO - Seed 1, Epoch 550: Val MSE 0.0282, Net Dead Frac 0.0000
+2026-12-23 14:57:36,964 - INFO - Seed 1, Epoch 600: Val MSE 0.0281, Net Dead Frac 0.0000
+2026-12-23 14:57:37,584 - INFO - Seed 1, Epoch 650: Val MSE 0.0280, Net Dead Frac 0.0000
+2026-12-23 14:57:38,211 - INFO - Seed 1, Epoch 700: Val MSE 0.0279, Net Dead Frac 0.0000
+2026-12-23 14:57:38,977 - INFO - Seed 1, Epoch 750: Val MSE 0.0278, Net Dead Frac 0.0000
+2026-12-23 14:57:40,207 - INFO - Seed 1, Epoch 800: Val MSE 0.0277, Net Dead Frac 0.0000
+2026-12-23 14:57:40,848 - INFO - Seed 1, Epoch 850: Val MSE 0.0275, Net Dead Frac 0.0000
+2026-12-23 14:57:41,695 - INFO - Seed 1, Epoch 900: Val MSE 0.0274, Net Dead Frac 0.0000
+2026-12-23 14:57:42,507 - INFO - Seed 1, Epoch 950: Val MSE 0.0272, Net Dead Frac 0.0000
+2026-12-23 14:57:43,289 - INFO - Seed 1, Epoch 1000: Val MSE 0.0269, Net Dead Frac 0.0000
+2026-12-23 14:57:43,931 - INFO - Seed 1, Epoch 1050: Val MSE 0.0266, Net Dead Frac 0.0000
+2026-12-23 14:57:44,633 - INFO - Seed 1, Epoch 1100: Val MSE 0.0259, Net Dead Frac 0.0000
+2026-12-23 14:57:45,347 - INFO - Seed 1, Epoch 1150: Val MSE 0.0245, Net Dead Frac 0.0000
+2026-12-23 14:57:46,045 - INFO - Seed 1, Epoch 1200: Val MSE 0.0226, Net Dead Frac 0.0000
+2026-12-23 14:57:47,135 - INFO - Seed 1, Epoch 1250: Val MSE 0.0222, Net Dead Frac 0.0000
+2026-12-23 14:57:47,942 - INFO - Seed 1, Epoch 1300: Val MSE 0.0222, Net Dead Frac 0.0000
+2026-12-23 14:57:48,686 - INFO - Seed 1, Epoch 1350: Val MSE 0.0220, Net Dead Frac 0.0000
+2026-12-23 14:57:49,525 - INFO - Seed 1, Epoch 1400: Val MSE 0.0219, Net Dead Frac 0.0000
+2026-12-23 14:57:50,944 - INFO - Seed 1, Epoch 1450: Val MSE 0.0216, Net Dead Frac 0.0000
+2026-12-23 14:57:51,887 - INFO - Seed 1, Epoch 1500: Val MSE 0.0213, Net Dead Frac 0.0000
+2026-12-23 14:57:52,922 - INFO - Seed 1, Epoch 1550: Val MSE 0.0211, Net Dead Frac 0.0000
+2026-12-23 14:57:53,798 - INFO - Seed 1, Epoch 1600: Val MSE 0.0210, Net Dead Frac 0.0000
+2026-12-23 14:57:54,444 - INFO - Seed 1, Epoch 1650: Val MSE 0.0209, Net Dead Frac 0.0000
+2026-12-23 14:57:55,104 - INFO - Seed 1, Epoch 1700: Val MSE 0.0208, Net Dead Frac 0.0000
+2026-12-23 14:57:55,889 - INFO - Seed 1, Epoch 1750: Val MSE 0.0208, Net Dead Frac 0.0000
+2026-12-23 14:57:56,697 - INFO - Seed 1, Epoch 1800: Val MSE 0.0207, Net Dead Frac 0.0000
+2026-12-23 14:57:58,100 - INFO - Seed 1, Epoch 1850: Val MSE 0.0207, Net Dead Frac 0.0000
+2026-12-23 14:57:58,840 - INFO - Seed 1, Epoch 1900: Val MSE 0.0206, Net Dead Frac 0.0000
+2026-12-23 14:57:59,595 - INFO - Seed 1, Epoch 1950: Val MSE 0.0206, Net Dead Frac 0.0000
+2026-12-23 14:58:00,377 - INFO - Seed 1, Epoch 1999: Val MSE 0.0206, Net Dead Frac 0.0000
+2026-12-23 14:58:00,391 - INFO - Seed 1, SAE Epoch 0: L0 0.6723
+2026-12-23 14:58:00,895 - INFO - Seed 1, SAE Epoch 100: L0 0.3744
+2026-12-23 14:58:01,350 - INFO - Seed 1, SAE Epoch 200: L0 0.2635
+2026-12-23 14:58:01,932 - INFO - Seed 1, SAE Epoch 300: L0 0.2139
+2026-12-23 14:58:02,500 - INFO - Seed 1, SAE Epoch 400: L0 0.2043
+2026-12-23 14:58:03,238 - INFO - Seed 1, SAE Epoch 500: L0 0.1973
+2026-12-23 14:58:03,763 - INFO - Seed 1, SAE Epoch 600: L0 0.1870
+2026-12-23 14:58:04,125 - INFO - Seed 1, SAE Epoch 700: L0 0.1828
+2026-12-23 14:58:04,511 - INFO - Seed 1, SAE Epoch 800: L0 0.1761
+2026-12-23 14:58:04,901 - INFO - Seed 1, SAE Epoch 900: L0 0.1690
+2026-12-23 14:58:05,231 - INFO - Seed 1, SAE Epoch 999: L0 0.1636
+2026-12-23 14:58:05,987 - INFO - Seed 1 Metrics: MACS 0.2925, Calib MACS 0.3775, Sparsity W4 0.0211, L0 Sparsity 0.4800, SAE MSE 2.7913, Interference 8.1444, Train MSE 0.0280, Val MSE 0.0206
+2026-12-23 14:58:05,989 - INFO - Starting seed 2 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 14:58:07,367 - INFO - Seed 2, Epoch 0: Val MSE 0.1308, Net Dead Frac 0.0000
+2026-12-23 14:58:08,094 - INFO - Seed 2, Epoch 50: Val MSE 0.1042, Net Dead Frac 0.0000
+2026-12-23 14:58:08,821 - INFO - Seed 2, Epoch 100: Val MSE 0.0916, Net Dead Frac 0.0000
+2026-12-23 14:58:09,527 - INFO - Seed 2, Epoch 150: Val MSE 0.0716, Net Dead Frac 0.0000
+2026-12-23 14:58:10,951 - INFO - Seed 2, Epoch 200: Val MSE 0.0433, Net Dead Frac 0.0000
+2026-12-23 14:58:14,502 - INFO - Seed 2, Epoch 250: Val MSE 0.0400, Net Dead Frac 0.0000
+2026-12-23 14:58:16,200 - INFO - Seed 2, Epoch 300: Val MSE 0.0392, Net Dead Frac 0.0000
+2026-12-23 14:58:17,243 - INFO - Seed 2, Epoch 350: Val MSE 0.0387, Net Dead Frac 0.0000
+2026-12-23 14:58:18,268 - INFO - Seed 2, Epoch 400: Val MSE 0.0382, Net Dead Frac 0.0000
+2026-12-23 14:58:19,342 - INFO - Seed 2, Epoch 450: Val MSE 0.0376, Net Dead Frac 0.0000
+2026-12-23 14:58:20,296 - INFO - Seed 2, Epoch 500: Val MSE 0.0370, Net Dead Frac 0.0000
+2026-12-23 14:58:21,225 - INFO - Seed 2, Epoch 550: Val MSE 0.0363, Net Dead Frac 0.0000
+2026-12-23 14:58:22,198 - INFO - Seed 2, Epoch 600: Val MSE 0.0356, Net Dead Frac 0.0000
+2026-12-23 14:58:23,179 - INFO - Seed 2, Epoch 650: Val MSE 0.0348, Net Dead Frac 0.0000
+2026-12-23 14:58:24,057 - INFO - Seed 2, Epoch 700: Val MSE 0.0338, Net Dead Frac 0.0000
+2026-12-23 14:58:24,788 - INFO - Seed 2, Epoch 750: Val MSE 0.0329, Net Dead Frac 0.0000
+2026-12-23 14:58:25,558 - INFO - Seed 2, Epoch 800: Val MSE 0.0320, Net Dead Frac 0.0000
+2026-12-23 14:58:26,313 - INFO - Seed 2, Epoch 850: Val MSE 0.0311, Net Dead Frac 0.0002
+2026-12-23 14:58:27,068 - INFO - Seed 2, Epoch 900: Val MSE 0.0299, Net Dead Frac 0.0005
+2026-12-23 14:58:27,926 - INFO - Seed 2, Epoch 950: Val MSE 0.0277, Net Dead Frac 0.0010
+2026-12-23 14:58:28,743 - INFO - Seed 2, Epoch 1000: Val MSE 0.0240, Net Dead Frac 0.0026
+2026-12-23 14:58:29,547 - INFO - Seed 2, Epoch 1050: Val MSE 0.0224, Net Dead Frac 0.0039
+2026-12-23 14:58:30,516 - INFO - Seed 2, Epoch 1100: Val MSE 0.0223, Net Dead Frac 0.0039
+2026-12-23 14:58:31,546 - INFO - Seed 2, Epoch 1150: Val MSE 0.0223, Net Dead Frac 0.0036
+2026-12-23 14:58:32,448 - INFO - Seed 2, Epoch 1200: Val MSE 0.0222, Net Dead Frac 0.0034
+2026-12-23 14:58:33,282 - INFO - Seed 2, Epoch 1250: Val MSE 0.0222, Net Dead Frac 0.0032
+2026-12-23 14:58:34,260 - INFO - Seed 2, Epoch 1300: Val MSE 0.0221, Net Dead Frac 0.0032
+2026-12-23 14:58:34,985 - INFO - Seed 2, Epoch 1350: Val MSE 0.0221, Net Dead Frac 0.0030
+2026-12-23 14:58:35,758 - INFO - Seed 2, Epoch 1400: Val MSE 0.0220, Net Dead Frac 0.0029
+2026-12-23 14:58:36,756 - INFO - Seed 2, Epoch 1450: Val MSE 0.0220, Net Dead Frac 0.0026
+2026-12-23 14:58:37,535 - INFO - Seed 2, Epoch 1500: Val MSE 0.0220, Net Dead Frac 0.0024
+2026-12-23 14:58:38,604 - INFO - Seed 2, Epoch 1550: Val MSE 0.0219, Net Dead Frac 0.0022
+2026-12-23 14:58:39,248 - INFO - Seed 2, Epoch 1600: Val MSE 0.0219, Net Dead Frac 0.0021
+2026-12-23 14:58:39,918 - INFO - Seed 2, Epoch 1650: Val MSE 0.0219, Net Dead Frac 0.0021
+2026-12-23 14:58:40,619 - INFO - Seed 2, Epoch 1700: Val MSE 0.0218, Net Dead Frac 0.0021
+2026-12-23 14:58:41,431 - INFO - Seed 2, Epoch 1750: Val MSE 0.0218, Net Dead Frac 0.0020
+2026-12-23 14:58:42,092 - INFO - Seed 2, Epoch 1800: Val MSE 0.0217, Net Dead Frac 0.0018
+2026-12-23 14:58:42,716 - INFO - Seed 2, Epoch 1850: Val MSE 0.0217, Net Dead Frac 0.0017
+2026-12-23 14:58:43,409 - INFO - Seed 2, Epoch 1900: Val MSE 0.0216, Net Dead Frac 0.0016
+2026-12-23 14:58:44,074 - INFO - Seed 2, Epoch 1950: Val MSE 0.0216, Net Dead Frac 0.0015
+2026-12-23 14:58:44,763 - INFO - Seed 2, Epoch 1999: Val MSE 0.0216, Net Dead Frac 0.0014
+2026-12-23 14:58:44,773 - INFO - Seed 2, SAE Epoch 0: L0 0.5488
+2026-12-23 14:58:45,107 - INFO - Seed 2, SAE Epoch 100: L0 0.2614
+2026-12-23 14:58:45,447 - INFO - Seed 2, SAE Epoch 200: L0 0.1649
+2026-12-23 14:58:45,919 - INFO - Seed 2, SAE Epoch 300: L0 0.1348
+2026-12-23 14:58:46,797 - INFO - Seed 2, SAE Epoch 400: L0 0.1197
+2026-12-23 14:58:47,544 - INFO - Seed 2, SAE Epoch 500: L0 0.1155
+2026-12-23 14:58:47,910 - INFO - Seed 2, SAE Epoch 600: L0 0.1134
+2026-12-23 14:58:48,347 - INFO - Seed 2, SAE Epoch 700: L0 0.1146
+2026-12-23 14:58:48,700 - INFO - Seed 2, SAE Epoch 800: L0 0.1134
+2026-12-23 14:58:49,072 - INFO - Seed 2, SAE Epoch 900: L0 0.1129
+2026-12-23 14:58:49,433 - INFO - Seed 2, SAE Epoch 999: L0 0.1098
+2026-12-23 14:58:50,334 - INFO - Seed 2 Metrics: MACS 0.2541, Calib MACS 0.5270, Sparsity W4 0.0498, L0 Sparsity 0.5860, SAE MSE 0.6382, Interference 7.2092, Train MSE 0.0208, Val MSE 0.0216
+2026-12-23 14:58:50,336 - INFO - Starting seed 3 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 14:58:51,670 - INFO - Seed 3, Epoch 0: Val MSE 0.2280, Net Dead Frac 0.0000
+2026-12-23 14:58:52,368 - INFO - Seed 3, Epoch 50: Val MSE 0.1890, Net Dead Frac 0.0000
+2026-12-23 14:58:53,273 - INFO - Seed 3, Epoch 100: Val MSE 0.1750, Net Dead Frac 0.0000
+2026-12-23 14:58:54,086 - INFO - Seed 3, Epoch 150: Val MSE 0.1598, Net Dead Frac 0.0000
+2026-12-23 14:58:54,899 - INFO - Seed 3, Epoch 200: Val MSE 0.0822, Net Dead Frac 0.0000
+2026-12-23 14:58:55,787 - INFO - Seed 3, Epoch 250: Val MSE 0.0574, Net Dead Frac 0.0000
+2026-12-23 14:58:56,721 - INFO - Seed 3, Epoch 300: Val MSE 0.0461, Net Dead Frac 0.0000
+2026-12-23 14:58:57,471 - INFO - Seed 3, Epoch 350: Val MSE 0.0392, Net Dead Frac 0.0000
+2026-12-23 14:58:58,207 - INFO - Seed 3, Epoch 400: Val MSE 0.0357, Net Dead Frac 0.0000
+2026-12-23 14:58:59,004 - INFO - Seed 3, Epoch 450: Val MSE 0.0325, Net Dead Frac 0.0000
+2026-12-23 14:58:59,673 - INFO - Seed 3, Epoch 500: Val MSE 0.0294, Net Dead Frac 0.0000
+2026-12-23 14:59:00,373 - INFO - Seed 3, Epoch 550: Val MSE 0.0264, Net Dead Frac 0.0000
+2026-12-23 14:59:01,032 - INFO - Seed 3, Epoch 600: Val MSE 0.0226, Net Dead Frac 0.0000
+2026-12-23 14:59:01,932 - INFO - Seed 3, Epoch 650: Val MSE 0.0194, Net Dead Frac 0.0000
+2026-12-23 14:59:02,842 - INFO - Seed 3, Epoch 700: Val MSE 0.0169, Net Dead Frac 0.0000
+2026-12-23 14:59:03,643 - INFO - Seed 3, Epoch 750: Val MSE 0.0162, Net Dead Frac 0.0000
+2026-12-23 14:59:04,378 - INFO - Seed 3, Epoch 800: Val MSE 0.0161, Net Dead Frac 0.0000
+2026-12-23 14:59:05,176 - INFO - Seed 3, Epoch 850: Val MSE 0.0157, Net Dead Frac 0.0000
+2026-12-23 14:59:05,919 - INFO - Seed 3, Epoch 900: Val MSE 0.0152, Net Dead Frac 0.0000
+2026-12-23 14:59:06,699 - INFO - Seed 3, Epoch 950: Val MSE 0.0146, Net Dead Frac 0.0000
+2026-12-23 14:59:07,497 - INFO - Seed 3, Epoch 1000: Val MSE 0.0142, Net Dead Frac 0.0000
+2026-12-23 14:59:08,232 - INFO - Seed 3, Epoch 1050: Val MSE 0.0144, Net Dead Frac 0.0000
+2026-12-23 14:59:08,878 - INFO - Seed 3, Epoch 1100: Val MSE 0.0144, Net Dead Frac 0.0000
+2026-12-23 14:59:09,518 - INFO - Seed 3, Epoch 1150: Val MSE 0.0146, Net Dead Frac 0.0001
+2026-12-23 14:59:10,200 - INFO - Seed 3, Epoch 1200: Val MSE 0.0148, Net Dead Frac 0.0001
+2026-12-23 14:59:10,860 - INFO - Seed 3, Epoch 1250: Val MSE 0.0149, Net Dead Frac 0.0002
+2026-12-23 14:59:11,511 - INFO - Seed 3, Epoch 1300: Val MSE 0.0148, Net Dead Frac 0.0003
+2026-12-23 14:59:12,199 - INFO - Seed 3, Epoch 1350: Val MSE 0.0147, Net Dead Frac 0.0003
+2026-12-23 14:59:12,825 - INFO - Seed 3, Epoch 1400: Val MSE 0.0146, Net Dead Frac 0.0003
+2026-12-23 14:59:13,490 - INFO - Seed 3, Epoch 1450: Val MSE 0.0142, Net Dead Frac 0.0004
+2026-12-23 14:59:14,236 - INFO - Seed 3, Epoch 1500: Val MSE 0.0137, Net Dead Frac 0.0004
+2026-12-23 14:59:15,096 - INFO - Seed 3, Epoch 1550: Val MSE 0.0133, Net Dead Frac 0.0005
+2026-12-23 14:59:15,865 - INFO - Seed 3, Epoch 1600: Val MSE 0.0128, Net Dead Frac 0.0004
+2026-12-23 14:59:16,700 - INFO - Seed 3, Epoch 1650: Val MSE 0.0124, Net Dead Frac 0.0004
+2026-12-23 14:59:17,588 - INFO - Seed 3, Epoch 1700: Val MSE 0.0117, Net Dead Frac 0.0003
+2026-12-23 14:59:18,394 - INFO - Seed 3, Epoch 1750: Val MSE 0.0112, Net Dead Frac 0.0003
+2026-12-23 14:59:19,187 - INFO - Seed 3, Epoch 1800: Val MSE 0.0109, Net Dead Frac 0.0003
+2026-12-23 14:59:19,891 - INFO - Seed 3, Epoch 1850: Val MSE 0.0100, Net Dead Frac 0.0003
+2026-12-23 14:59:20,604 - INFO - Seed 3, Epoch 1900: Val MSE 0.0094, Net Dead Frac 0.0003
+2026-12-23 14:59:21,304 - INFO - Seed 3, Epoch 1950: Val MSE 0.0090, Net Dead Frac 0.0001
+2026-12-23 14:59:21,974 - INFO - Seed 3, Epoch 1999: Val MSE 0.0086, Net Dead Frac 0.0002
+2026-12-23 14:59:21,992 - INFO - Seed 3, SAE Epoch 0: L0 0.4694
+2026-12-23 14:59:22,394 - INFO - Seed 3, SAE Epoch 100: L0 0.4280
+2026-12-23 14:59:22,762 - INFO - Seed 3, SAE Epoch 200: L0 0.2809
+2026-12-23 14:59:23,261 - INFO - Seed 3, SAE Epoch 300: L0 0.2597
+2026-12-23 14:59:23,634 - INFO - Seed 3, SAE Epoch 400: L0 0.2430
+2026-12-23 14:59:24,322 - INFO - Seed 3, SAE Epoch 500: L0 0.1912
+2026-12-23 14:59:24,838 - INFO - Seed 3, SAE Epoch 600: L0 0.1800
+2026-12-23 14:59:25,402 - INFO - Seed 3, SAE Epoch 700: L0 0.1749
+2026-12-23 14:59:25,929 - INFO - Seed 3, SAE Epoch 800: L0 0.1700
+2026-12-23 14:59:26,479 - INFO - Seed 3, SAE Epoch 900: L0 0.1662
+2026-12-23 14:59:26,845 - INFO - Seed 3, SAE Epoch 999: L0 0.1608
+2026-12-23 14:59:27,692 - INFO - Seed 3 Metrics: MACS 0.2821, Calib MACS 0.2665, Sparsity W4 0.0740, L0 Sparsity 0.3472, SAE MSE 0.5163, Interference 7.2755, Train MSE 0.0062, Val MSE 0.0086
+2026-12-23 14:59:27,693 - INFO - Starting seed 4 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 14:59:29,332 - INFO - Seed 4, Epoch 0: Val MSE 0.0891, Net Dead Frac 0.0000
+2026-12-23 14:59:30,441 - INFO - Seed 4, Epoch 50: Val MSE 0.0638, Net Dead Frac 0.0000
+2026-12-23 14:59:31,390 - INFO - Seed 4, Epoch 100: Val MSE 0.0564, Net Dead Frac 0.0000
+2026-12-23 14:59:32,223 - INFO - Seed 4, Epoch 150: Val MSE 0.0376, Net Dead Frac 0.0000
+2026-12-23 14:59:33,068 - INFO - Seed 4, Epoch 200: Val MSE 0.0334, Net Dead Frac 0.0000
+2026-12-23 14:59:33,847 - INFO - Seed 4, Epoch 250: Val MSE 0.0323, Net Dead Frac 0.0000
+2026-12-23 14:59:34,667 - INFO - Seed 4, Epoch 300: Val MSE 0.0293, Net Dead Frac 0.0001
+2026-12-23 14:59:35,435 - INFO - Seed 4, Epoch 350: Val MSE 0.0255, Net Dead Frac 0.0001
+2026-12-23 14:59:36,197 - INFO - Seed 4, Epoch 400: Val MSE 0.0246, Net Dead Frac 0.0003
+2026-12-23 14:59:36,908 - INFO - Seed 4, Epoch 450: Val MSE 0.0239, Net Dead Frac 0.0004
+2026-12-23 14:59:37,708 - INFO - Seed 4, Epoch 500: Val MSE 0.0231, Net Dead Frac 0.0006
+2026-12-23 14:59:38,502 - INFO - Seed 4, Epoch 550: Val MSE 0.0223, Net Dead Frac 0.0006
+2026-12-23 14:59:39,268 - INFO - Seed 4, Epoch 600: Val MSE 0.0217, Net Dead Frac 0.0006
+2026-12-23 14:59:40,035 - INFO - Seed 4, Epoch 650: Val MSE 0.0212, Net Dead Frac 0.0006
+2026-12-23 14:59:40,689 - INFO - Seed 4, Epoch 700: Val MSE 0.0209, Net Dead Frac 0.0006
+2026-12-23 14:59:41,594 - INFO - Seed 4, Epoch 750: Val MSE 0.0205, Net Dead Frac 0.0008
+2026-12-23 14:59:42,384 - INFO - Seed 4, Epoch 800: Val MSE 0.0203, Net Dead Frac 0.0007
+2026-12-23 14:59:43,129 - INFO - Seed 4, Epoch 850: Val MSE 0.0201, Net Dead Frac 0.0006
+2026-12-23 14:59:43,828 - INFO - Seed 4, Epoch 900: Val MSE 0.0198, Net Dead Frac 0.0005
+2026-12-23 14:59:44,642 - INFO - Seed 4, Epoch 950: Val MSE 0.0195, Net Dead Frac 0.0005
+2026-12-23 14:59:45,455 - INFO - Seed 4, Epoch 1000: Val MSE 0.0192, Net Dead Frac 0.0005
+2026-12-23 14:59:46,127 - INFO - Seed 4, Epoch 1050: Val MSE 0.0188, Net Dead Frac 0.0006
+2026-12-23 14:59:46,797 - INFO - Seed 4, Epoch 1100: Val MSE 0.0185, Net Dead Frac 0.0006
+2026-12-23 14:59:47,514 - INFO - Seed 4, Epoch 1150: Val MSE 0.0181, Net Dead Frac 0.0008
+2026-12-23 14:59:48,154 - INFO - Seed 4, Epoch 1200: Val MSE 0.0179, Net Dead Frac 0.0010
+2026-12-23 14:59:48,845 - INFO - Seed 4, Epoch 1250: Val MSE 0.0175, Net Dead Frac 0.0011
+2026-12-23 14:59:49,693 - INFO - Seed 4, Epoch 1300: Val MSE 0.0171, Net Dead Frac 0.0011
+2026-12-23 14:59:50,484 - INFO - Seed 4, Epoch 1350: Val MSE 0.0166, Net Dead Frac 0.0011
+2026-12-23 14:59:51,433 - INFO - Seed 4, Epoch 1400: Val MSE 0.0160, Net Dead Frac 0.0012
+2026-12-23 14:59:52,182 - INFO - Seed 4, Epoch 1450: Val MSE 0.0152, Net Dead Frac 0.0013
+2026-12-23 14:59:52,797 - INFO - Seed 4, Epoch 1500: Val MSE 0.0142, Net Dead Frac 0.0013
+2026-12-23 14:59:53,477 - INFO - Seed 4, Epoch 1550: Val MSE 0.0132, Net Dead Frac 0.0014
+2026-12-23 14:59:54,147 - INFO - Seed 4, Epoch 1600: Val MSE 0.0122, Net Dead Frac 0.0015
+2026-12-23 14:59:54,760 - INFO - Seed 4, Epoch 1650: Val MSE 0.0116, Net Dead Frac 0.0012
+2026-12-23 14:59:55,440 - INFO - Seed 4, Epoch 1700: Val MSE 0.0111, Net Dead Frac 0.0011
+2026-12-23 14:59:56,111 - INFO - Seed 4, Epoch 1750: Val MSE 0.0108, Net Dead Frac 0.0012
+2026-12-23 14:59:56,813 - INFO - Seed 4, Epoch 1800: Val MSE 0.0104, Net Dead Frac 0.0015
+2026-12-23 14:59:57,479 - INFO - Seed 4, Epoch 1850: Val MSE 0.0100, Net Dead Frac 0.0017
+2026-12-23 14:59:58,206 - INFO - Seed 4, Epoch 1900: Val MSE 0.0098, Net Dead Frac 0.0019
+2026-12-23 14:59:59,215 - INFO - Seed 4, Epoch 1950: Val MSE 0.0096, Net Dead Frac 0.0027
+2026-12-23 15:00:00,392 - INFO - Seed 4, Epoch 1999: Val MSE 0.0096, Net Dead Frac 0.0029
+2026-12-23 15:00:00,408 - INFO - Seed 4, SAE Epoch 0: L0 0.5947
+2026-12-23 15:00:00,829 - INFO - Seed 4, SAE Epoch 100: L0 0.4543
+2026-12-23 15:00:01,194 - INFO - Seed 4, SAE Epoch 200: L0 0.3395
+2026-12-23 15:00:01,564 - INFO - Seed 4, SAE Epoch 300: L0 0.2954
+2026-12-23 15:00:01,921 - INFO - Seed 4, SAE Epoch 400: L0 0.2726
+2026-12-23 15:00:02,254 - INFO - Seed 4, SAE Epoch 500: L0 0.2599
+2026-12-23 15:00:02,605 - INFO - Seed 4, SAE Epoch 600: L0 0.2514
+2026-12-23 15:00:03,101 - INFO - Seed 4, SAE Epoch 700: L0 0.2169
+2026-12-23 15:00:03,686 - INFO - Seed 4, SAE Epoch 800: L0 0.2098
+2026-12-23 15:00:04,344 - INFO - Seed 4, SAE Epoch 900: L0 0.2059
+2026-12-23 15:00:04,735 - INFO - Seed 4, SAE Epoch 999: L0 0.2268
+2026-12-23 15:00:05,905 - INFO - Seed 4 Metrics: MACS 0.2792, Calib MACS 0.2299, Sparsity W4 0.0782, L0 Sparsity 0.4880, SAE MSE 0.4794, Interference 7.4506, Train MSE 0.0138, Val MSE 0.0096
+2026-12-23 15:00:05,909 - INFO - Starting seed 5 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 15:00:08,167 - INFO - Seed 5, Epoch 0: Val MSE 0.1346, Net Dead Frac 0.0000
+2026-12-23 15:00:09,239 - INFO - Seed 5, Epoch 50: Val MSE 0.1053, Net Dead Frac 0.0000
+2026-12-23 15:00:10,193 - INFO - Seed 5, Epoch 100: Val MSE 0.0931, Net Dead Frac 0.0000
+2026-12-23 15:00:11,098 - INFO - Seed 5, Epoch 150: Val MSE 0.0842, Net Dead Frac 0.0000
+2026-12-23 15:00:11,907 - INFO - Seed 5, Epoch 200: Val MSE 0.0568, Net Dead Frac 0.0000
+2026-12-23 15:00:12,596 - INFO - Seed 5, Epoch 250: Val MSE 0.0528, Net Dead Frac 0.0000
+2026-12-23 15:00:13,468 - INFO - Seed 5, Epoch 300: Val MSE 0.0519, Net Dead Frac 0.0000
+2026-12-23 15:00:14,689 - INFO - Seed 5, Epoch 350: Val MSE 0.0510, Net Dead Frac 0.0000
+2026-12-23 15:00:16,143 - INFO - Seed 5, Epoch 400: Val MSE 0.0475, Net Dead Frac 0.0000
+2026-12-23 15:00:17,223 - INFO - Seed 5, Epoch 450: Val MSE 0.0274, Net Dead Frac 0.0000
+2026-12-23 15:00:18,399 - INFO - Seed 5, Epoch 500: Val MSE 0.0257, Net Dead Frac 0.0000
+2026-12-23 15:00:19,450 - INFO - Seed 5, Epoch 550: Val MSE 0.0250, Net Dead Frac 0.0000
+2026-12-23 15:00:20,172 - INFO - Seed 5, Epoch 600: Val MSE 0.0242, Net Dead Frac 0.0000
+2026-12-23 15:00:20,839 - INFO - Seed 5, Epoch 650: Val MSE 0.0235, Net Dead Frac 0.0000
+2026-12-23 15:00:21,530 - INFO - Seed 5, Epoch 700: Val MSE 0.0228, Net Dead Frac 0.0000
+2026-12-23 15:00:22,271 - INFO - Seed 5, Epoch 750: Val MSE 0.0222, Net Dead Frac 0.0000
+2026-12-23 15:00:22,918 - INFO - Seed 5, Epoch 800: Val MSE 0.0215, Net Dead Frac 0.0000
+2026-12-23 15:00:23,624 - INFO - Seed 5, Epoch 850: Val MSE 0.0211, Net Dead Frac 0.0000
+2026-12-23 15:00:24,316 - INFO - Seed 5, Epoch 900: Val MSE 0.0209, Net Dead Frac 0.0000
+2026-12-23 15:00:24,978 - INFO - Seed 5, Epoch 950: Val MSE 0.0208, Net Dead Frac 0.0000
+2026-12-23 15:00:25,832 - INFO - Seed 5, Epoch 1000: Val MSE 0.0209, Net Dead Frac 0.0000
+2026-12-23 15:00:26,721 - INFO - Seed 5, Epoch 1050: Val MSE 0.0211, Net Dead Frac 0.0000
+2026-12-23 15:00:27,421 - INFO - Seed 5, Epoch 1100: Val MSE 0.0207, Net Dead Frac 0.0002
+2026-12-23 15:00:28,143 - INFO - Seed 5, Epoch 1150: Val MSE 0.0199, Net Dead Frac 0.0002
+2026-12-23 15:00:28,932 - INFO - Seed 5, Epoch 1200: Val MSE 0.0191, Net Dead Frac 0.0003
+2026-12-23 15:00:29,643 - INFO - Seed 5, Epoch 1250: Val MSE 0.0184, Net Dead Frac 0.0005
+2026-12-23 15:00:30,395 - INFO - Seed 5, Epoch 1300: Val MSE 0.0180, Net Dead Frac 0.0007
+2026-12-23 15:00:31,178 - INFO - Seed 5, Epoch 1350: Val MSE 0.0176, Net Dead Frac 0.0008
+2026-12-23 15:00:31,816 - INFO - Seed 5, Epoch 1400: Val MSE 0.0173, Net Dead Frac 0.0009
+2026-12-23 15:00:32,547 - INFO - Seed 5, Epoch 1450: Val MSE 0.0170, Net Dead Frac 0.0010
+2026-12-23 15:00:33,255 - INFO - Seed 5, Epoch 1500: Val MSE 0.0168, Net Dead Frac 0.0011
+2026-12-23 15:00:33,851 - INFO - Seed 5, Epoch 1550: Val MSE 0.0165, Net Dead Frac 0.0012
+2026-12-23 15:00:34,560 - INFO - Seed 5, Epoch 1600: Val MSE 0.0161, Net Dead Frac 0.0013
+2026-12-23 15:00:35,278 - INFO - Seed 5, Epoch 1650: Val MSE 0.0158, Net Dead Frac 0.0013
+2026-12-23 15:00:35,927 - INFO - Seed 5, Epoch 1700: Val MSE 0.0154, Net Dead Frac 0.0016
+2026-12-23 15:00:36,743 - INFO - Seed 5, Epoch 1750: Val MSE 0.0149, Net Dead Frac 0.0017
+2026-12-23 15:00:37,670 - INFO - Seed 5, Epoch 1800: Val MSE 0.0146, Net Dead Frac 0.0017
+2026-12-23 15:00:38,530 - INFO - Seed 5, Epoch 1850: Val MSE 0.0143, Net Dead Frac 0.0018
+2026-12-23 15:00:39,449 - INFO - Seed 5, Epoch 1900: Val MSE 0.0140, Net Dead Frac 0.0018
+2026-12-23 15:00:40,272 - INFO - Seed 5, Epoch 1950: Val MSE 0.0138, Net Dead Frac 0.0017
+2026-12-23 15:00:41,116 - INFO - Seed 5, Epoch 1999: Val MSE 0.0136, Net Dead Frac 0.0017
+2026-12-23 15:00:41,143 - INFO - Seed 5, SAE Epoch 0: L0 0.5431
+2026-12-23 15:00:41,666 - INFO - Seed 5, SAE Epoch 100: L0 0.2391
+2026-12-23 15:00:42,206 - INFO - Seed 5, SAE Epoch 200: L0 0.2593
+2026-12-23 15:00:42,686 - INFO - Seed 5, SAE Epoch 300: L0 0.1799
+2026-12-23 15:00:43,116 - INFO - Seed 5, SAE Epoch 400: L0 0.1657
+2026-12-23 15:00:43,490 - INFO - Seed 5, SAE Epoch 500: L0 0.1575
+2026-12-23 15:00:43,798 - INFO - Seed 5, SAE Epoch 600: L0 0.1524
+2026-12-23 15:00:44,089 - INFO - Seed 5, SAE Epoch 700: L0 0.1499
+2026-12-23 15:00:44,381 - INFO - Seed 5, SAE Epoch 800: L0 0.1483
+2026-12-23 15:00:44,685 - INFO - Seed 5, SAE Epoch 900: L0 0.1473
+2026-12-23 15:00:44,986 - INFO - Seed 5, SAE Epoch 999: L0 0.1463
+2026-12-23 15:00:45,943 - INFO - Seed 5 Metrics: MACS 0.2978, Calib MACS 0.5352, Sparsity W4 0.0620, L0 Sparsity 0.3952, SAE MSE 4.6298, Interference 8.4435, Train MSE 0.0137, Val MSE 0.0136
+2026-12-23 15:00:45,945 - INFO - Starting seed 6 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 15:00:47,572 - INFO - Seed 6, Epoch 0: Val MSE 0.1550, Net Dead Frac 0.0000
+2026-12-23 15:00:48,331 - INFO - Seed 6, Epoch 50: Val MSE 0.1146, Net Dead Frac 0.0000
+2026-12-23 15:00:49,493 - INFO - Seed 6, Epoch 100: Val MSE 0.0964, Net Dead Frac 0.0000
+2026-12-23 15:00:50,564 - INFO - Seed 6, Epoch 150: Val MSE 0.0709, Net Dead Frac 0.0000
+2026-12-23 15:00:51,626 - INFO - Seed 6, Epoch 200: Val MSE 0.0541, Net Dead Frac 0.0001
+2026-12-23 15:00:52,607 - INFO - Seed 6, Epoch 250: Val MSE 0.0498, Net Dead Frac 0.0002
+2026-12-23 15:00:53,486 - INFO - Seed 6, Epoch 300: Val MSE 0.0470, Net Dead Frac 0.0001
+2026-12-23 15:00:54,383 - INFO - Seed 6, Epoch 350: Val MSE 0.0439, Net Dead Frac 0.0002
+2026-12-23 15:00:55,043 - INFO - Seed 6, Epoch 400: Val MSE 0.0395, Net Dead Frac 0.0002
+2026-12-23 15:00:55,778 - INFO - Seed 6, Epoch 450: Val MSE 0.0357, Net Dead Frac 0.0002
+2026-12-23 15:00:56,409 - INFO - Seed 6, Epoch 500: Val MSE 0.0333, Net Dead Frac 0.0003
+2026-12-23 15:00:56,994 - INFO - Seed 6, Epoch 550: Val MSE 0.0314, Net Dead Frac 0.0005
+2026-12-23 15:00:57,699 - INFO - Seed 6, Epoch 600: Val MSE 0.0297, Net Dead Frac 0.0006
+2026-12-23 15:00:58,323 - INFO - Seed 6, Epoch 650: Val MSE 0.0294, Net Dead Frac 0.0006
+2026-12-23 15:00:58,929 - INFO - Seed 6, Epoch 700: Val MSE 0.0294, Net Dead Frac 0.0005
+2026-12-23 15:00:59,608 - INFO - Seed 6, Epoch 750: Val MSE 0.0291, Net Dead Frac 0.0003
+2026-12-23 15:01:00,207 - INFO - Seed 6, Epoch 800: Val MSE 0.0284, Net Dead Frac 0.0003
+2026-12-23 15:01:00,894 - INFO - Seed 6, Epoch 850: Val MSE 0.0275, Net Dead Frac 0.0003
+2026-12-23 15:01:01,583 - INFO - Seed 6, Epoch 900: Val MSE 0.0268, Net Dead Frac 0.0003
+2026-12-23 15:01:02,240 - INFO - Seed 6, Epoch 950: Val MSE 0.0262, Net Dead Frac 0.0003
+2026-12-23 15:01:02,866 - INFO - Seed 6, Epoch 1000: Val MSE 0.0258, Net Dead Frac 0.0003
+2026-12-23 15:01:03,475 - INFO - Seed 6, Epoch 1050: Val MSE 0.0252, Net Dead Frac 0.0003
+2026-12-23 15:01:04,092 - INFO - Seed 6, Epoch 1100: Val MSE 0.0247, Net Dead Frac 0.0003
+2026-12-23 15:01:04,705 - INFO - Seed 6, Epoch 1150: Val MSE 0.0239, Net Dead Frac 0.0003
+2026-12-23 15:01:05,544 - INFO - Seed 6, Epoch 1200: Val MSE 0.0234, Net Dead Frac 0.0003
+2026-12-23 15:01:06,290 - INFO - Seed 6, Epoch 1250: Val MSE 0.0228, Net Dead Frac 0.0003
+2026-12-23 15:01:06,967 - INFO - Seed 6, Epoch 1300: Val MSE 0.0225, Net Dead Frac 0.0004
+2026-12-23 15:01:07,720 - INFO - Seed 6, Epoch 1350: Val MSE 0.0220, Net Dead Frac 0.0005
+2026-12-23 15:01:08,465 - INFO - Seed 6, Epoch 1400: Val MSE 0.0217, Net Dead Frac 0.0005
+2026-12-23 15:01:09,132 - INFO - Seed 6, Epoch 1450: Val MSE 0.0213, Net Dead Frac 0.0005
+2026-12-23 15:01:09,779 - INFO - Seed 6, Epoch 1500: Val MSE 0.0209, Net Dead Frac 0.0006
+2026-12-23 15:01:10,355 - INFO - Seed 6, Epoch 1550: Val MSE 0.0204, Net Dead Frac 0.0008
+2026-12-23 15:01:10,943 - INFO - Seed 6, Epoch 1600: Val MSE 0.0200, Net Dead Frac 0.0008
+2026-12-23 15:01:11,539 - INFO - Seed 6, Epoch 1650: Val MSE 0.0196, Net Dead Frac 0.0008
+2026-12-23 15:01:12,115 - INFO - Seed 6, Epoch 1700: Val MSE 0.0192, Net Dead Frac 0.0008
+2026-12-23 15:01:12,696 - INFO - Seed 6, Epoch 1750: Val MSE 0.0188, Net Dead Frac 0.0008
+2026-12-23 15:01:13,275 - INFO - Seed 6, Epoch 1800: Val MSE 0.0184, Net Dead Frac 0.0008
+2026-12-23 15:01:13,852 - INFO - Seed 6, Epoch 1850: Val MSE 0.0182, Net Dead Frac 0.0009
+2026-12-23 15:01:14,424 - INFO - Seed 6, Epoch 1900: Val MSE 0.0179, Net Dead Frac 0.0009
+2026-12-23 15:01:15,029 - INFO - Seed 6, Epoch 1950: Val MSE 0.0176, Net Dead Frac 0.0009
+2026-12-23 15:01:15,657 - INFO - Seed 6, Epoch 1999: Val MSE 0.0174, Net Dead Frac 0.0009
+2026-12-23 15:01:15,671 - INFO - Seed 6, SAE Epoch 0: L0 0.3726
+2026-12-23 15:01:16,072 - INFO - Seed 6, SAE Epoch 100: L0 0.3761
+2026-12-23 15:01:16,409 - INFO - Seed 6, SAE Epoch 200: L0 0.3676
+2026-12-23 15:01:16,736 - INFO - Seed 6, SAE Epoch 300: L0 0.3271
+2026-12-23 15:01:17,073 - INFO - Seed 6, SAE Epoch 400: L0 0.3145
+2026-12-23 15:01:17,383 - INFO - Seed 6, SAE Epoch 500: L0 0.3085
+2026-12-23 15:01:17,726 - INFO - Seed 6, SAE Epoch 600: L0 0.2751
+2026-12-23 15:01:18,032 - INFO - Seed 6, SAE Epoch 700: L0 0.2727
+2026-12-23 15:01:18,368 - INFO - Seed 6, SAE Epoch 800: L0 0.2715
+2026-12-23 15:01:18,708 - INFO - Seed 6, SAE Epoch 900: L0 0.2393
+2026-12-23 15:01:19,027 - INFO - Seed 6, SAE Epoch 999: L0 0.2280
+2026-12-23 15:01:19,702 - INFO - Seed 6 Metrics: MACS 0.2702, Calib MACS 0.3684, Sparsity W4 0.0819, L0 Sparsity 0.3694, SAE MSE 1.2633, Interference 8.1253, Train MSE 0.0077, Val MSE 0.0174
+2026-12-23 15:01:19,703 - INFO - Starting seed 7 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 15:01:20,900 - INFO - Seed 7, Epoch 0: Val MSE 0.1085, Net Dead Frac 0.0000
+2026-12-23 15:01:21,625 - INFO - Seed 7, Epoch 50: Val MSE 0.0875, Net Dead Frac 0.0000
+2026-12-23 15:01:22,233 - INFO - Seed 7, Epoch 100: Val MSE 0.0840, Net Dead Frac 0.0000
+2026-12-23 15:01:22,831 - INFO - Seed 7, Epoch 150: Val MSE 0.0806, Net Dead Frac 0.0000
+2026-12-23 15:01:23,432 - INFO - Seed 7, Epoch 200: Val MSE 0.0504, Net Dead Frac 0.0000
+2026-12-23 15:01:24,009 - INFO - Seed 7, Epoch 250: Val MSE 0.0449, Net Dead Frac 0.0000
+2026-12-23 15:01:24,590 - INFO - Seed 7, Epoch 300: Val MSE 0.0405, Net Dead Frac 0.0000
+2026-12-23 15:01:25,181 - INFO - Seed 7, Epoch 350: Val MSE 0.0391, Net Dead Frac 0.0000
+2026-12-23 15:01:25,791 - INFO - Seed 7, Epoch 400: Val MSE 0.0365, Net Dead Frac 0.0000
+2026-12-23 15:01:26,407 - INFO - Seed 7, Epoch 450: Val MSE 0.0343, Net Dead Frac 0.0000
+2026-12-23 15:01:27,065 - INFO - Seed 7, Epoch 500: Val MSE 0.0335, Net Dead Frac 0.0000
+2026-12-23 15:01:27,695 - INFO - Seed 7, Epoch 550: Val MSE 0.0331, Net Dead Frac 0.0001
+2026-12-23 15:01:28,291 - INFO - Seed 7, Epoch 600: Val MSE 0.0326, Net Dead Frac 0.0004
+2026-12-23 15:01:28,899 - INFO - Seed 7, Epoch 650: Val MSE 0.0319, Net Dead Frac 0.0005
+2026-12-23 15:01:29,498 - INFO - Seed 7, Epoch 700: Val MSE 0.0310, Net Dead Frac 0.0007
+2026-12-23 15:01:30,093 - INFO - Seed 7, Epoch 750: Val MSE 0.0303, Net Dead Frac 0.0006
+2026-12-23 15:01:30,787 - INFO - Seed 7, Epoch 800: Val MSE 0.0296, Net Dead Frac 0.0007
+2026-12-23 15:01:31,645 - INFO - Seed 7, Epoch 850: Val MSE 0.0289, Net Dead Frac 0.0008
+2026-12-23 15:01:32,638 - INFO - Seed 7, Epoch 900: Val MSE 0.0284, Net Dead Frac 0.0010
+2026-12-23 15:01:33,462 - INFO - Seed 7, Epoch 950: Val MSE 0.0277, Net Dead Frac 0.0014
+2026-12-23 15:01:34,239 - INFO - Seed 7, Epoch 1000: Val MSE 0.0269, Net Dead Frac 0.0015
+2026-12-23 15:01:35,155 - INFO - Seed 7, Epoch 1050: Val MSE 0.0261, Net Dead Frac 0.0020
+2026-12-23 15:01:36,000 - INFO - Seed 7, Epoch 1100: Val MSE 0.0248, Net Dead Frac 0.0024
+2026-12-23 15:01:36,777 - INFO - Seed 7, Epoch 1150: Val MSE 0.0233, Net Dead Frac 0.0024
+2026-12-23 15:01:37,847 - INFO - Seed 7, Epoch 1200: Val MSE 0.0217, Net Dead Frac 0.0023
+2026-12-23 15:01:38,657 - INFO - Seed 7, Epoch 1250: Val MSE 0.0203, Net Dead Frac 0.0025
+2026-12-23 15:01:39,576 - INFO - Seed 7, Epoch 1300: Val MSE 0.0192, Net Dead Frac 0.0035
+2026-12-23 15:01:40,497 - INFO - Seed 7, Epoch 1350: Val MSE 0.0180, Net Dead Frac 0.0042
+2026-12-23 15:01:41,590 - INFO - Seed 7, Epoch 1400: Val MSE 0.0170, Net Dead Frac 0.0051
+2026-12-23 15:01:42,394 - INFO - Seed 7, Epoch 1450: Val MSE 0.0161, Net Dead Frac 0.0067
+2026-12-23 15:01:43,397 - INFO - Seed 7, Epoch 1500: Val MSE 0.0151, Net Dead Frac 0.0091
+2026-12-23 15:01:44,740 - INFO - Seed 7, Epoch 1550: Val MSE 0.0143, Net Dead Frac 0.0123
+2026-12-23 15:01:45,671 - INFO - Seed 7, Epoch 1600: Val MSE 0.0137, Net Dead Frac 0.0143
+2026-12-23 15:01:46,280 - INFO - Seed 7, Epoch 1650: Val MSE 0.0133, Net Dead Frac 0.0157
+2026-12-23 15:01:46,924 - INFO - Seed 7, Epoch 1700: Val MSE 0.0130, Net Dead Frac 0.0169
+2026-12-23 15:01:47,590 - INFO - Seed 7, Epoch 1750: Val MSE 0.0127, Net Dead Frac 0.0181
+2026-12-23 15:01:49,105 - INFO - Seed 7, Epoch 1800: Val MSE 0.0125, Net Dead Frac 0.0196
+2026-12-23 15:01:50,176 - INFO - Seed 7, Epoch 1850: Val MSE 0.0123, Net Dead Frac 0.0205
+2026-12-23 15:01:51,084 - INFO - Seed 7, Epoch 1900: Val MSE 0.0123, Net Dead Frac 0.0210
+2026-12-23 15:01:51,940 - INFO - Seed 7, Epoch 1950: Val MSE 0.0121, Net Dead Frac 0.0216
+2026-12-23 15:01:52,904 - INFO - Seed 7, Epoch 1999: Val MSE 0.0119, Net Dead Frac 0.0222
+2026-12-23 15:01:52,927 - INFO - Seed 7, SAE Epoch 0: L0 0.4707
+2026-12-23 15:01:53,351 - INFO - Seed 7, SAE Epoch 100: L0 0.4408
+2026-12-23 15:01:53,775 - INFO - Seed 7, SAE Epoch 200: L0 0.4524
+2026-12-23 15:01:54,110 - INFO - Seed 7, SAE Epoch 300: L0 0.3748
+2026-12-23 15:01:54,393 - INFO - Seed 7, SAE Epoch 400: L0 0.3267
+2026-12-23 15:01:54,693 - INFO - Seed 7, SAE Epoch 500: L0 0.3383
+2026-12-23 15:01:54,979 - INFO - Seed 7, SAE Epoch 600: L0 0.3085
+2026-12-23 15:01:55,273 - INFO - Seed 7, SAE Epoch 700: L0 0.3005
+2026-12-23 15:01:55,567 - INFO - Seed 7, SAE Epoch 800: L0 0.2419
+2026-12-23 15:01:55,869 - INFO - Seed 7, SAE Epoch 900: L0 0.2329
+2026-12-23 15:01:56,168 - INFO - Seed 7, SAE Epoch 999: L0 0.1959
+2026-12-23 15:01:56,945 - INFO - Seed 7 Metrics: MACS 0.3276, Calib MACS 0.2681, Sparsity W4 0.0758, L0 Sparsity 0.5389, SAE MSE 2.1750, Interference 11.0277, Train MSE 0.0095, Val MSE 0.0119
+2026-12-23 15:01:56,946 - INFO - Starting seed 8 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 15:01:58,087 - INFO - Seed 8, Epoch 0: Val MSE 0.1263, Net Dead Frac 0.0000
+2026-12-23 15:01:58,671 - INFO - Seed 8, Epoch 50: Val MSE 0.1034, Net Dead Frac 0.0000
+2026-12-23 15:01:59,290 - INFO - Seed 8, Epoch 100: Val MSE 0.0904, Net Dead Frac 0.0000
+2026-12-23 15:01:59,886 - INFO - Seed 8, Epoch 150: Val MSE 0.0362, Net Dead Frac 0.0000
+2026-12-23 15:02:00,612 - INFO - Seed 8, Epoch 200: Val MSE 0.0305, Net Dead Frac 0.0000
+2026-12-23 15:02:01,261 - INFO - Seed 8, Epoch 250: Val MSE 0.0299, Net Dead Frac 0.0000
+2026-12-23 15:02:01,960 - INFO - Seed 8, Epoch 300: Val MSE 0.0293, Net Dead Frac 0.0000
+2026-12-23 15:02:02,725 - INFO - Seed 8, Epoch 350: Val MSE 0.0288, Net Dead Frac 0.0000
+2026-12-23 15:02:03,396 - INFO - Seed 8, Epoch 400: Val MSE 0.0283, Net Dead Frac 0.0000
+2026-12-23 15:02:04,127 - INFO - Seed 8, Epoch 450: Val MSE 0.0277, Net Dead Frac 0.0000
+2026-12-23 15:02:04,740 - INFO - Seed 8, Epoch 500: Val MSE 0.0271, Net Dead Frac 0.0000
+2026-12-23 15:02:05,321 - INFO - Seed 8, Epoch 550: Val MSE 0.0261, Net Dead Frac 0.0000
+2026-12-23 15:02:05,960 - INFO - Seed 8, Epoch 600: Val MSE 0.0254, Net Dead Frac 0.0000
+2026-12-23 15:02:06,577 - INFO - Seed 8, Epoch 650: Val MSE 0.0249, Net Dead Frac 0.0000
+2026-12-23 15:02:07,200 - INFO - Seed 8, Epoch 700: Val MSE 0.0245, Net Dead Frac 0.0000
+2026-12-23 15:02:07,824 - INFO - Seed 8, Epoch 750: Val MSE 0.0238, Net Dead Frac 0.0000
+2026-12-23 15:02:08,433 - INFO - Seed 8, Epoch 800: Val MSE 0.0180, Net Dead Frac 0.0000
+2026-12-23 15:02:09,044 - INFO - Seed 8, Epoch 850: Val MSE 0.0171, Net Dead Frac 0.0000
+2026-12-23 15:02:09,652 - INFO - Seed 8, Epoch 900: Val MSE 0.0164, Net Dead Frac 0.0000
+2026-12-23 15:02:10,249 - INFO - Seed 8, Epoch 950: Val MSE 0.0160, Net Dead Frac 0.0000
+2026-12-23 15:02:10,859 - INFO - Seed 8, Epoch 1000: Val MSE 0.0157, Net Dead Frac 0.0000
+2026-12-23 15:02:11,462 - INFO - Seed 8, Epoch 1050: Val MSE 0.0156, Net Dead Frac 0.0000
+2026-12-23 15:02:12,117 - INFO - Seed 8, Epoch 1100: Val MSE 0.0153, Net Dead Frac 0.0000
+2026-12-23 15:02:12,767 - INFO - Seed 8, Epoch 1150: Val MSE 0.0133, Net Dead Frac 0.0000
+2026-12-23 15:02:13,382 - INFO - Seed 8, Epoch 1200: Val MSE 0.0117, Net Dead Frac 0.0000
+2026-12-23 15:02:14,174 - INFO - Seed 8, Epoch 1250: Val MSE 0.0112, Net Dead Frac 0.0000
+2026-12-23 15:02:14,894 - INFO - Seed 8, Epoch 1300: Val MSE 0.0110, Net Dead Frac 0.0000
+2026-12-23 15:02:15,534 - INFO - Seed 8, Epoch 1350: Val MSE 0.0110, Net Dead Frac 0.0000
+2026-12-23 15:02:16,176 - INFO - Seed 8, Epoch 1400: Val MSE 0.0107, Net Dead Frac 0.0000
+2026-12-23 15:02:16,834 - INFO - Seed 8, Epoch 1450: Val MSE 0.0105, Net Dead Frac 0.0000
+2026-12-23 15:02:17,519 - INFO - Seed 8, Epoch 1500: Val MSE 0.0103, Net Dead Frac 0.0000
+2026-12-23 15:02:18,149 - INFO - Seed 8, Epoch 1550: Val MSE 0.0101, Net Dead Frac 0.0000
+2026-12-23 15:02:18,888 - INFO - Seed 8, Epoch 1600: Val MSE 0.0098, Net Dead Frac 0.0000
+2026-12-23 15:02:19,662 - INFO - Seed 8, Epoch 1650: Val MSE 0.0094, Net Dead Frac 0.0001
+2026-12-23 15:02:20,317 - INFO - Seed 8, Epoch 1700: Val MSE 0.0088, Net Dead Frac 0.0001
+2026-12-23 15:02:21,043 - INFO - Seed 8, Epoch 1750: Val MSE 0.0082, Net Dead Frac 0.0002
+2026-12-23 15:02:21,716 - INFO - Seed 8, Epoch 1800: Val MSE 0.0079, Net Dead Frac 0.0002
+2026-12-23 15:02:22,309 - INFO - Seed 8, Epoch 1850: Val MSE 0.0077, Net Dead Frac 0.0002
+2026-12-23 15:02:22,917 - INFO - Seed 8, Epoch 1900: Val MSE 0.0076, Net Dead Frac 0.0003
+2026-12-23 15:02:23,513 - INFO - Seed 8, Epoch 1950: Val MSE 0.0074, Net Dead Frac 0.0003
+2026-12-23 15:02:24,159 - INFO - Seed 8, Epoch 1999: Val MSE 0.0073, Net Dead Frac 0.0003
+2026-12-23 15:02:24,169 - INFO - Seed 8, SAE Epoch 0: L0 0.6831
+2026-12-23 15:02:24,476 - INFO - Seed 8, SAE Epoch 100: L0 0.4806
+2026-12-23 15:02:24,825 - INFO - Seed 8, SAE Epoch 200: L0 0.3806
+2026-12-23 15:02:25,128 - INFO - Seed 8, SAE Epoch 300: L0 0.3434
+2026-12-23 15:02:25,454 - INFO - Seed 8, SAE Epoch 400: L0 0.2993
+2026-12-23 15:02:25,772 - INFO - Seed 8, SAE Epoch 500: L0 0.2552
+2026-12-23 15:02:26,135 - INFO - Seed 8, SAE Epoch 600: L0 0.2320
+2026-12-23 15:02:26,443 - INFO - Seed 8, SAE Epoch 700: L0 0.2211
+2026-12-23 15:02:26,752 - INFO - Seed 8, SAE Epoch 800: L0 0.2166
+2026-12-23 15:02:27,062 - INFO - Seed 8, SAE Epoch 900: L0 0.2140
+2026-12-23 15:02:27,395 - INFO - Seed 8, SAE Epoch 999: L0 0.2134
+2026-12-23 15:02:28,030 - INFO - Seed 8 Metrics: MACS 0.2558, Calib MACS 0.5127, Sparsity W4 0.0723, L0 Sparsity 0.4534, SAE MSE 0.7542, Interference 5.8297, Train MSE 0.0089, Val MSE 0.0073
+2026-12-23 15:02:28,032 - INFO - Starting seed 9 with config: init=random, noise=positive_kurtosis, reg=l1, act=gelu
+2026-12-23 15:02:29,204 - INFO - Seed 9, Epoch 0: Val MSE 0.1123, Net Dead Frac 0.0000
+2026-12-23 15:02:29,800 - INFO - Seed 9, Epoch 50: Val MSE 0.0740, Net Dead Frac 0.0000
+2026-12-23 15:02:30,437 - INFO - Seed 9, Epoch 100: Val MSE 0.0565, Net Dead Frac 0.0000
+2026-12-23 15:02:31,076 - INFO - Seed 9, Epoch 150: Val MSE 0.0414, Net Dead Frac 0.0000
+2026-12-23 15:02:31,688 - INFO - Seed 9, Epoch 200: Val MSE 0.0333, Net Dead Frac 0.0000
+2026-12-23 15:02:32,278 - INFO - Seed 9, Epoch 250: Val MSE 0.0309, Net Dead Frac 0.0000
+2026-12-23 15:02:32,901 - INFO - Seed 9, Epoch 300: Val MSE 0.0303, Net Dead Frac 0.0000
+2026-12-23 15:02:33,506 - INFO - Seed 9, Epoch 350: Val MSE 0.0296, Net Dead Frac 0.0000
+2026-12-23 15:02:34,148 - INFO - Seed 9, Epoch 400: Val MSE 0.0272, Net Dead Frac 0.0002
+2026-12-23 15:02:34,723 - INFO - Seed 9, Epoch 450: Val MSE 0.0297, Net Dead Frac 0.0002
+2026-12-23 15:02:35,312 - INFO - Seed 9, Epoch 500: Val MSE 0.0276, Net Dead Frac 0.0000
+2026-12-23 15:02:35,872 - INFO - Seed 9, Epoch 550: Val MSE 0.0246, Net Dead Frac 0.0000
+2026-12-23 15:02:36,405 - INFO - Seed 9, Epoch 600: Val MSE 0.0225, Net Dead Frac 0.0002
+2026-12-23 15:02:36,963 - INFO - Seed 9, Epoch 650: Val MSE 0.0205, Net Dead Frac 0.0004
+2026-12-23 15:02:37,968 - INFO - Seed 9, Epoch 700: Val MSE 0.0188, Net Dead Frac 0.0004
+2026-12-23 15:02:39,091 - INFO - Seed 9, Epoch 750: Val MSE 0.0174, Net Dead Frac 0.0003
+2026-12-23 15:02:39,694 - INFO - Seed 9, Epoch 800: Val MSE 0.0160, Net Dead Frac 0.0000
+2026-12-23 15:02:40,276 - INFO - Seed 9, Epoch 850: Val MSE 0.0151, Net Dead Frac 0.0000
+2026-12-23 15:02:41,039 - INFO - Seed 9, Epoch 900: Val MSE 0.0146, Net Dead Frac 0.0000
+2026-12-23 15:02:41,830 - INFO - Seed 9, Epoch 950: Val MSE 0.0145, Net Dead Frac 0.0000
+2026-12-23 15:02:42,488 - INFO - Seed 9, Epoch 1000: Val MSE 0.0143, Net Dead Frac 0.0000
+2026-12-23 15:02:43,138 - INFO - Seed 9, Epoch 1050: Val MSE 0.0141, Net Dead Frac 0.0002
+2026-12-23 15:02:43,740 - INFO - Seed 9, Epoch 1100: Val MSE 0.0140, Net Dead Frac 0.0006
+2026-12-23 15:02:44,352 - INFO - Seed 9, Epoch 1150: Val MSE 0.0135, Net Dead Frac 0.0010
+2026-12-23 15:02:44,956 - INFO - Seed 9, Epoch 1200: Val MSE 0.0127, Net Dead Frac 0.0013
+2026-12-23 15:02:45,548 - INFO - Seed 9, Epoch 1250: Val MSE 0.0117, Net Dead Frac 0.0029
+2026-12-23 15:02:46,170 - INFO - Seed 9, Epoch 1300: Val MSE 0.0109, Net Dead Frac 0.0040
+2026-12-23 15:02:46,902 - INFO - Seed 9, Epoch 1350: Val MSE 0.0105, Net Dead Frac 0.0048
+2026-12-23 15:02:47,716 - INFO - Seed 9, Epoch 1400: Val MSE 0.0101, Net Dead Frac 0.0062
+2026-12-23 15:02:48,540 - INFO - Seed 9, Epoch 1450: Val MSE 0.0097, Net Dead Frac 0.0080
+2026-12-23 15:02:49,186 - INFO - Seed 9, Epoch 1500: Val MSE 0.0095, Net Dead Frac 0.0092
+2026-12-23 15:02:49,806 - INFO - Seed 9, Epoch 1550: Val MSE 0.0092, Net Dead Frac 0.0110
+2026-12-23 15:02:50,388 - INFO - Seed 9, Epoch 1600: Val MSE 0.0089, Net Dead Frac 0.0122
+2026-12-23 15:02:50,972 - INFO - Seed 9, Epoch 1650: Val MSE 0.0087, Net Dead Frac 0.0134
+2026-12-23 15:02:51,564 - INFO - Seed 9, Epoch 1700: Val MSE 0.0083, Net Dead Frac 0.0146
+2026-12-23 15:02:52,148 - INFO - Seed 9, Epoch 1750: Val MSE 0.0081, Net Dead Frac 0.0151
+2026-12-23 15:02:52,761 - INFO - Seed 9, Epoch 1800: Val MSE 0.0080, Net Dead Frac 0.0166
+2026-12-23 15:02:53,351 - INFO - Seed 9, Epoch 1850: Val MSE 0.0079, Net Dead Frac 0.0177
+2026-12-23 15:02:53,942 - INFO - Seed 9, Epoch 1900: Val MSE 0.0078, Net Dead Frac 0.0186
+2026-12-23 15:02:54,549 - INFO - Seed 9, Epoch 1950: Val MSE 0.0078, Net Dead Frac 0.0194
+2026-12-23 15:02:55,196 - INFO - Seed 9, Epoch 1999: Val MSE 0.0077, Net Dead Frac 0.0202
+2026-12-23 15:02:55,207 - INFO - Seed 9, SAE Epoch 0: L0 0.5226
+2026-12-23 15:02:55,509 - INFO - Seed 9, SAE Epoch 100: L0 0.4886
+2026-12-23 15:02:55,831 - INFO - Seed 9, SAE Epoch 200: L0 0.4459
+2026-12-23 15:02:56,173 - INFO - Seed 9, SAE Epoch 300: L0 0.3921
+2026-12-23 15:02:56,481 - INFO - Seed 9, SAE Epoch 400: L0 0.2744
+2026-12-23 15:02:56,782 - INFO - Seed 9, SAE Epoch 500: L0 0.2428
+2026-12-23 15:02:57,118 - INFO - Seed 9, SAE Epoch 600: L0 0.2271
+2026-12-23 15:02:57,447 - INFO - Seed 9, SAE Epoch 700: L0 0.1888
+2026-12-23 15:02:57,893 - INFO - Seed 9, SAE Epoch 800: L0 0.1803
+2026-12-23 15:02:58,626 - INFO - Seed 9, SAE Epoch 900: L0 0.2017
+2026-12-23 15:02:59,134 - INFO - Seed 9, SAE Epoch 999: L0 0.1726
+2026-12-23 15:02:59,981 - INFO - Seed 9 Metrics: MACS 0.2865, Calib MACS 0.3408, Sparsity W4 0.0641, L0 Sparsity 0.3973, SAE MSE 0.6253, Interference 9.2300, Train MSE 0.0079, Val MSE 0.0077
+2026-12-23 15:02:59,981 - INFO - Average Macs: 0.2826 +/- 0.0202
+2026-12-23 15:02:59,983 - INFO - Average Calibrated_macs: 0.3827 +/- 0.1064
+2026-12-23 15:02:59,983 - INFO - Average Sparsity_w4: 0.0627 +/- 0.0177
+2026-12-23 15:02:59,984 - INFO - Average L0_sparsity: 0.4537 +/- 0.0724
+2026-12-23 15:02:59,984 - INFO - Average Sae_mse: 1.4790 +/- 1.2800
+2026-12-23 15:02:59,985 - INFO - Average Train_mse: 0.0133 +/- 0.0065
+2026-12-23 15:02:59,985 - INFO - Average Val_mse: 0.0141 +/- 0.0057
+2026-12-23 15:02:59,985 - INFO - Average Interference: 8.0211 +/- 1.3171

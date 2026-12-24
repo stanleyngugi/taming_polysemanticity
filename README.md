@@ -1,21 +1,20 @@
 # Polysemanticity Toy Model Experiment
 
 > [!NOTE]
-> **Retrospective note.** This exploratory study compared full training
-> configurations rather than isolating every factor. Because the headline
-> L1/ReLU and L2/GELU settings differ in both regularization and activation, the
-> 17.9% result is best read as a configuration-level observation that motivates
-> the proposed mechanism, rather than a controlled estimate of the effect of L2
-> alone. The project is preserved for its experimental findings, debugging
-> process, and the hypotheses it generated.
+> **Corrected on 23 December 2026.** The first version credited L2 for an 18% drop,
+> but GELU was changed along with it. All 16 combinations have now been run
+> ([`rerun/RESULTS.md`](rerun/RESULTS.md)). GELU has the largest and most consistent
+> effect on Interference (-11.7%), L2 a smaller and less certain one (-9.2%), and init
+> and noise can't be told apart from seed variation. The rerun also fixes the SAE's
+> encoder and decoder weights being tied by accident on a CPU.
 
 ## Overview
 
 This repository contains a PyTorch-based toy model for studying incidental polysemanticity in neural networks, inspired by foundational work in mechanistic interpretability (MI). Polysemanticity refers to the phenomenon where individual neurons or latents activate for multiple unrelated features, complicating model auditability and safety. While superposition theory attributes this to capacity constraints, incidental polysemanticity arises from training artifacts like regularization or noise, even in overcapacity regimes.
 
-The experiment uses a simple MLP trained on synthetic correlated data, followed by a sparse autoencoder (SAE) to decompose representations and measure entanglement via metrics like Mean Absolute Cosine Similarity (MACS) and weighted Interference. Through ablations on initialization (random vs. orthogonal), regularization (L1 vs. L2), activation functions (ReLU vs. GELU), and noise types (bipolar vs. positive kurtosis), we test mitigations for incidental polysemanticity. Key findings: L2 regularization reduces polysemanticity by ~18% compared to L1, challenging the "sparse = interpretable" assumption in overcomplete settings.
+The experiment uses a simple MLP trained on synthetic correlated data, followed by a sparse autoencoder (SAE) to decompose representations and measure entanglement via metrics like Mean Absolute Cosine Similarity (MACS) and weighted Interference. Through ablations on initialization (random vs. orthogonal), regularization (L1 vs. L2), activation functions (ReLU vs. GELU), and noise types (bipolar vs. positive kurtosis), we test mitigations for incidental polysemanticity. Key findings: GELU lowers the overlap between SAE features the most, and L2 lowers it by less and less reliably.
 
-This is an exploratory toy—designed for quick iteration and insight, not production. It demonstrates practical pitfalls (e.g., dying ReLUs) and mitigations (e.g., LeakyReLU revival). For full details, see the blog post on my research site: [Taming Incidental Polysemanticity in Toy Models](https://stanleyngugi.netlify.app/posts/taming_polysemanticity).
+This is an exploratory toy—designed for quick iteration and insight, not production. It demonstrates practical pitfalls (e.g., dying ReLUs) and mitigations (e.g., LeakyReLU revival). For full details, see the blog post on my research site: [Training choices and incidental polysemanticity in a toy model](https://stanleyngugi.netlify.app/posts/taming_polysemanticity).
 
 ## Features
 - **Synthetic Data Generation**: Correlated feature groups with tunable co-occurrence, sparsity, and non-linear targets to simulate "temptation" for entanglement.
@@ -85,7 +84,7 @@ Then: `bash run_ablations.sh`.
 - **Logs**: Per-seed metrics in `experiment.log` (e.g., "Seed 0 Metrics: MACS 0.2954...").
 - **Averages**: Printed at end (e.g., "Average Interference: 6.3689 +/- 1.2965").
 - **Plots**: Cosine overlap matrices as `overlap_[config]_seed[N].png`—high off-diagonals indicate polysemanticity.
-- **Key Insights from Runs**: L2 combos show lower poly (Inter ~6.4-7.1 vs. L1 ~8.1-9.1), with max mitigation achieving -26.8% Interference reduction.
+- **Results**: see [`rerun/RESULTS.md`](rerun/RESULTS.md).
 
 ## Project Structure
 - `models.py`: Defines Config dataclass, Network (MLP with ablatable init/act/reg), and SAE (with LeakyReLU/bias fixes for revival).
@@ -96,7 +95,7 @@ Then: `bash run_ablations.sh`.
 - `overlap_*.png`: Generated visualization files.
 
 ## Scope and Future Work
-- **Ablation scope**: The headline result compares L1/ReLU and L2/GELU configurations. A factorial ablation would separate the contribution of each choice.
+- **Ablation scope**: L1 and L2 use the same coefficient, with no attempt to match their strength. A sweep over both is still missing.
 - **Exploratory metrics**: Calibrated MACS, L0, reconstruction, and importance-weighted interference are experimental proxies intended for within-study comparison.
 - **Toy-Only**: Synthetic data limits real-world applicability—extend to PEFT/LoRA fine-tuning on LLMs like Llama to probe poly in adapters without catastrophic forgetting.
 - **Volatility**: SAE_MSE high variance (CV 50-492%) from pos kurt tails—add gradient clipping (norm=1.0) to stabilize.
